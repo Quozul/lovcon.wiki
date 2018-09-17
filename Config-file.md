@@ -1,5 +1,5 @@
 # Config file
-Lovcon comes with a config file to edit some default values,
+Lovcon comes with a config file to edit some default values, the config file is located in `console/config.lua`, here is a list of all properties you can edit:
 
 * **Width and height:** The default size of the console
 * **Font:** The default font of the console
