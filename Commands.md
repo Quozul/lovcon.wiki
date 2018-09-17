@@ -31,11 +31,14 @@ Each commands can have up to 7 properties:
 
 * **function** `execution(command, args, memory)`
   * This is the function called when the command is executed
-  * 3 arguments are parsed in this function:
+  * 3 arguments are given when the function is called:
     * `command` contain all the characters after the last arguments *including spaces*
     * `args` contain all arguments depending on the amount of arguments specified in the `arguments` property
     * `memory` the memory of the command is also given if, in some cases, you need it (*see the `loop` command exemple*)
   * If you want to do your own argument checking and prints the `usage` message if something is wrong, you can `return true`, the console will automatically prints that message
 
 * **function** `update(dt, memory)`
-  * This function is called every time, even if the console is closed
+  * This function is called every time, even if the console is closed so you can execute commands based on the variable stored in the memory
+  * 2 arguments are given:
+    * `dt` which is the time between the last two frames [link](https://love2d.org/wiki/love.timer.getDelta)
+    * `memory`, see above ↑
