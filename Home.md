@@ -5,9 +5,10 @@ Lovecon is an in-game console for your Löve 2D games. You are free to use or ed
 
 ## How do I use it?
 * Copy the file `console` in your game's folder
-  * The console come with some cursors, you have to copy the `data` folder as well or edit the source code
+  * The console come with some cursors, you have to copy the `data` folder as well, or edit the source code
+* Add this awesome line `console.registercallbacks()` in your `love.load()` function so all the callbacks will be registered with only one line
+  * If you don't wan't to register all callbacks, you can still call them manually
 * Open up the file `console/config.lua` and edit the properties
-  * **Note:** Changing the font can result to bugs
-  * Set `limit` to `nil` to save all logs
+  * You can find a description of all commands on [this page](https://github.com/Quozul/lovcon/wiki/Config-file)
 * Edit the commands in the `console/commands.lua` file
-* The default key to open the console is F1, you can change it in the config file
+* The default key to open the console is `f1`, you can change it in the config file
