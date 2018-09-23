@@ -8,7 +8,7 @@ Lovcon comes with a config file to edit some default values, the config file is 
   * Leave it to `nil` to set the font to the current font used
 
 * **Limit:** The maximum amount of logs saved, if the limit is reached, the older logs will be removed
-  ** Leave it to `nil` to save all logs
+  * Leave it to `nil` to save all logs
 
 * **Openkey:** The key that toggles the console
   * Default key: `f1`
